@@ -1,0 +1,51 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "build",
+            "type": "shell",
+            "command": "gcc",
+            "args": [
+                "task101.c",
+                "-o",
+                "task101.exe",
+                "-I./include",
+                "-L./lib",
+                "-lSDL3"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "problemMatcher": ["$gcc"]
+        },
+        {
+            "label": "build task102",
+            "type": "shell",
+            "command": "gcc",
+            "args": [
+                "task102.c",
+                "-o",
+                "task102.exe",
+                "-I./include",
+                "-L./lib",
+                "-lSDL3"
+            ],
+            "problemMatcher": ["$gcc"]
+        },
+        {
+            "label": "build task103",
+            "type": "shell",
+            "command": "gcc",
+            "args": [
+                "task103.c",
+                "-o",
+                "task103.exe",
+                "-I./include",
+                "-L./lib",
+                "-lSDL3"
+            ],
+            "problemMatcher": ["$gcc"]
+        }
+    ]
+}
